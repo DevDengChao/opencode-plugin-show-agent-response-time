@@ -51,7 +51,7 @@
     "prepublishOnly": "npm run typecheck && npm test"
   },
   "dependencies": {
-    "@opencode/plugin": "2.2.7"
+    "@opencode/plugin": "2.5.1"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
